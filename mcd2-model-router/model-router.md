@@ -1,5 +1,7 @@
 https://www.notdiamond.ai/blog/a-comprehensive-guide-to-model-routing
 
+https://zhuanlan.zhihu.com/p/2055330047238709333
+
 # A Comprehensive Guide to Model Routing 
 
 **Model routing is the practice of intelligently choosing the best model at the lowest cost for each incoming AI request, rather than using a single model for every request.**
